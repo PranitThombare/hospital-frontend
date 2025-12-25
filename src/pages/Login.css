@@ -1,0 +1,186 @@
+/* --- PAGE CONTAINER --- */
+.login-container {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #eff6ff 0%, #dbeafe 100%);
+    /* Soft Blue Gradient */
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    padding: 20px;
+}
+
+/* --- LOGIN CARD --- */
+.login-card {
+    background: white;
+    padding: 2.5rem;
+    border-radius: 1.5rem;
+    /* Rounded corners like Dashboard */
+    box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1), 0 8px 10px -6px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 400px;
+    text-align: center;
+    transition: transform 0.3s ease;
+}
+
+.login-card:hover {
+    transform: translateY(-5px);
+    /* Subtle float effect */
+}
+
+/* --- BRANDING --- */
+.brand-header {
+    margin-bottom: 2rem;
+}
+
+.brand-title {
+    font-size: 1.75rem;
+    font-weight: 800;
+    color: #1d4ed8;
+    /* Blue-700 */
+    letter-spacing: -0.025em;
+    margin: 0;
+}
+
+.brand-highlight {
+    color: #14b8a6;
+    /* Teal-500 matching Dashboard */
+}
+
+.brand-subtitle {
+    font-size: 0.875rem;
+    color: #64748b;
+    margin-top: 0.25rem;
+}
+
+/* --- INPUTS --- */
+.input-wrapper {
+    margin-bottom: 1rem;
+}
+
+.input-group {
+    width: 100%;
+    padding: 0.875rem 1rem;
+    border: 1px solid #cbd5e1;
+    border-radius: 0.75rem;
+    font-size: 0.95rem;
+    color: #1e293b;
+    background-color: #f8fafc;
+    transition: all 0.2s;
+    outline: none;
+    box-sizing: border-box;
+}
+
+.input-group:focus {
+    border-color: #3b82f6;
+    background-color: white;
+    box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1);
+}
+
+/* --- BUTTON --- */
+.login-btn {
+    width: 100%;
+    padding: 0.875rem;
+    background: linear-gradient(to right, #2563eb, #1d4ed8);
+    color: white;
+    font-weight: 600;
+    border: none;
+    border-radius: 0.75rem;
+    cursor: pointer;
+    font-size: 1rem;
+    margin-top: 0.5rem;
+    transition: opacity 0.2s;
+    box-shadow: 0 4px 6px -1px rgba(37, 99, 235, 0.2);
+}
+
+.login-btn:hover {
+    opacity: 0.9;
+    box-shadow: 0 6px 8px -1px rgba(37, 99, 235, 0.3);
+}
+
+/* --- ERROR MESSAGE --- */
+.error-popup {
+    margin-top: 1rem;
+    padding: 0.75rem;
+    background-color: #fef2f2;
+    border: 1px solid #fecaca;
+    color: #b91c1c;
+    font-size: 0.875rem;
+    border-radius: 0.5rem;
+    animation: shake 0.3s ease-in-out;
+}
+
+@keyframes shake {
+
+    0%,
+    100% {
+        transform: translateX(0);
+    }
+
+    25% {
+        transform: translateX(-5px);
+    }
+
+    75% {
+        transform: translateX(5px);
+    }
+}
+
+/* --- DIVIDER --- */
+.divider {
+    display: flex;
+    align-items: center;
+    text-align: center;
+    margin: 1.5rem 0;
+    color: #94a3b8;
+    font-size: 0.8rem;
+}
+
+.divider::before,
+.divider::after {
+    content: '';
+    flex: 1;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.divider span {
+    padding: 0 10px;
+}
+
+/* --- REGISTER LINKS --- */
+.links-container {
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
+}
+
+.custom-link {
+    flex: 1;
+    text-decoration: none;
+    padding: 0.6rem;
+    border-radius: 0.5rem;
+    font-size: 0.875rem;
+    font-weight: 500;
+    transition: all 0.2s;
+    text-align: center;
+}
+
+.patient-link {
+    background-color: #eff6ff;
+    color: #1d4ed8;
+    border: 1px solid #bfdbfe;
+}
+
+.patient-link:hover {
+    background-color: #dbeafe;
+}
+
+.doctor-link {
+    background-color: #f0fdfa;
+    color: #0f766e;
+    border: 1px solid #99f6e4;
+}
+
+.doctor-link:hover {
+    background-color: #ccfbf1;
+}

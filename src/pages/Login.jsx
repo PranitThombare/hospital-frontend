@@ -19,6 +19,11 @@ export default function Login() {
         e.preventDefault();
         setError("");
 
+        if (password.length <= 6) {
+            setError("Password must be greater than 6 characters");
+            return;
+        }
+
         try {
             const res = await api.post("/api/auth/login", { email, password });
 

@@ -18,6 +18,13 @@ export default function RegisterFormPatient({ title, submit, setForm }) {
     setError("");
 
     setForm((prev) => {
+
+       const nameRegex = /^[A-Za-z\s]+$/;
+       if (!nameRegex.test(prev.name)) {
+      setError("Name should contain only letters (no numbers or special characters)");
+      return prev;
+    }
+    
       if (prev.password !== prev.confirmPassword) {
         setError("Password and Confirm Password must be the same");
         return prev;
